@@ -1,11 +1,12 @@
 {
-  "generatedAt" : "2026-12-05",
+  "generatedAt" : "2026-12-12",
   "items" : [
     {
+      "category" : "beef",
       "gradeSpread" : {
-        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-04",
-        "prime" : "1.209",
-        "select" : "0.852"
+        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-11",
+        "prime" : "1.206",
+        "select" : "0.841"
       },
       "hint" : "A 1-inch boneless ribeye is usually 12–16 oz; one steak often feeds two.",
       "id" : "ribeye-boneless",
@@ -14,15 +15,18 @@
       "unit" : "pound"
     },
     {
+      "category" : "beef",
       "hint" : "A 1-inch boneless ribeye is usually 12–16 oz; one steak often feeds two.",
       "id" : "ribeye-boneless-grassfed",
       "name" : "Ribeye steak, boneless, grass-fed",
       "servingOunces" : 10,
-      "unit" : "pound"
+      "unit" : "pound",
+      "variantOf" : "ribeye-boneless"
     },
     {
+      "category" : "beef",
       "gradeSpread" : {
-        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-04",
+        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-11",
         "prime" : "1.403",
         "select" : "0.822"
       },
@@ -33,8 +37,9 @@
       "unit" : "pound"
     },
     {
+      "category" : "beef",
       "gradeSpread" : {
-        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-04",
+        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-11",
         "prime" : "1.149",
         "select" : "0.971"
       },
@@ -45,8 +50,9 @@
       "unit" : "pound"
     },
     {
+      "category" : "beef",
       "gradeSpread" : {
-        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-04",
+        "basis" : "USDA wholesale grade spread, 52 weeks to 2026-12-11",
         "prime" : "1.048",
         "select" : "0.991"
       },
@@ -57,6 +63,7 @@
       "unit" : "pound"
     },
     {
+      "category" : "beef",
       "hint" : "A burger patty is 4–6 oz; most packages are about 1 lb.",
       "id" : "ground-beef-80",
       "name" : "Ground beef 80–89%",
@@ -64,6 +71,7 @@
       "unit" : "pound"
     },
     {
+      "category" : "poultry",
       "hint" : "One breast is usually 8–12 oz; often enough for two.",
       "id" : "chicken-breast-boneless",
       "name" : "Chicken breast, boneless",
@@ -82,6 +90,16 @@
     }
   ],
   "observations" : [
+    {
+      "date" : "2026-12-11",
+      "detail" : "Conventional, 510 stores, $1.99–$3.99",
+      "itemID" : "chicken-breast-boneless",
+      "kind" : "sale",
+      "price" : "3.44",
+      "region" : "Northeast",
+      "source" : "usda",
+      "storeCount" : 510
+    },
     {
       "date" : "2026-12-04",
       "detail" : "Conventional, 49 stores, $2.49",
@@ -131,6 +149,15 @@
       "region" : "Northeast",
       "source" : "usda",
       "storeCount" : 132
+    },
+    {
+      "date" : "2026-11-01",
+      "detail" : "Chicken breast, boneless",
+      "itemID" : "chicken-breast-boneless",
+      "kind" : "regular",
+      "price" : "3.882",
+      "region" : "Northeast",
+      "source" : "bls"
     },
     {
       "date" : "2026-10-30",
@@ -202,16 +229,6 @@
       "storeCount" : 736
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "Conventional, 370 stores, $1.99–$3.99",
-      "itemID" : "chicken-breast-boneless",
-      "kind" : "sale",
-      "price" : "2.70",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 370
-    },
-    {
       "date" : "2026-09-01",
       "detail" : "Chicken breast, boneless",
       "itemID" : "chicken-breast-boneless",
@@ -221,13 +238,48 @@
       "source" : "bls"
     },
     {
-      "date" : "2026-08-01",
-      "detail" : "Chicken breast, boneless",
-      "itemID" : "chicken-breast-boneless",
-      "kind" : "regular",
-      "price" : "3.829",
+      "date" : "2026-12-11",
+      "detail" : "Choice, Conventional, 771 stores, $4.99–$9.99",
+      "grade" : "choice",
+      "itemID" : "chuck-roast-boneless",
+      "kind" : "sale",
+      "price" : "6.78",
       "region" : "Northeast",
-      "source" : "bls"
+      "source" : "usda",
+      "storeCount" : 771
+    },
+    {
+      "date" : "2026-12-11",
+      "detail" : "Branded Choice, Conventional, 541 stores, $6.99–$10.99",
+      "grade" : "choice",
+      "itemID" : "chuck-roast-boneless",
+      "kind" : "sale",
+      "price" : "8.60",
+      "region" : "Northeast",
+      "source" : "usda",
+      "storeCount" : 541
+    },
+    {
+      "date" : "2026-12-11",
+      "detail" : "Branded Prime, Conventional, 336 stores, $7.99–$8.99",
+      "grade" : "prime",
+      "itemID" : "chuck-roast-boneless",
+      "kind" : "sale",
+      "price" : "8.92",
+      "region" : "Northeast",
+      "source" : "usda",
+      "storeCount" : 336
+    },
+    {
+      "date" : "2026-12-11",
+      "detail" : "No grade stated, Conventional, 14 stores, $7.99",
+      "grade" : "ungraded",
+      "itemID" : "chuck-roast-boneless",
+      "kind" : "sale",
+      "price" : "7.99",
+      "region" : "Northeast",
+      "source" : "usda",
+      "storeCount" : 14
     },
     {
       "date" : "2026-12-04",
@@ -604,37 +656,15 @@
       "storeCount" : 225
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "Branded Prime, Conventional, 313 stores, $8.99",
-      "grade" : "prime",
-      "itemID" : "chuck-roast-boneless",
+      "date" : "2026-12-11",
+      "detail" : "No grade stated, Conventional, 393 stores, $5.99–$10.99",
+      "grade" : "ungraded",
+      "itemID" : "ground-beef-80",
       "kind" : "sale",
-      "price" : "8.99",
+      "price" : "6.88",
       "region" : "Northeast",
       "source" : "usda",
-      "storeCount" : 313
-    },
-    {
-      "date" : "2026-09-18",
-      "detail" : "Branded Choice, Conventional, 582 stores, $5.99–$7.99",
-      "grade" : "choice",
-      "itemID" : "chuck-roast-boneless",
-      "kind" : "sale",
-      "price" : "7.13",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 582
-    },
-    {
-      "date" : "2026-09-18",
-      "detail" : "Choice, Conventional, 935 stores, $5.99–$8.99",
-      "grade" : "choice",
-      "itemID" : "chuck-roast-boneless",
-      "kind" : "sale",
-      "price" : "6.96",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 935
+      "storeCount" : 393
     },
     {
       "date" : "2026-12-04",
@@ -723,6 +753,15 @@
       "region" : "Northeast",
       "source" : "usda",
       "storeCount" : 313
+    },
+    {
+      "date" : "2026-11-01",
+      "detail" : "Ground beef, 100% beef (all lean levels)",
+      "itemID" : "ground-beef-80",
+      "kind" : "regular",
+      "price" : "6.696",
+      "region" : "Northeast",
+      "source" : "bls"
     },
     {
       "date" : "2026-10-30",
@@ -855,42 +894,11 @@
       "storeCount" : 23
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "Branded, no grade stated, Conventional, 313 stores, $5.99",
-      "grade" : "ungraded",
-      "itemID" : "ground-beef-80",
-      "kind" : "sale",
-      "price" : "5.99",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 313
-    },
-    {
-      "date" : "2026-09-18",
-      "detail" : "No grade stated, Conventional, 743 stores, $4.59–$7.99",
-      "grade" : "ungraded",
-      "itemID" : "ground-beef-80",
-      "kind" : "sale",
-      "price" : "5.64",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 743
-    },
-    {
       "date" : "2026-09-01",
       "detail" : "Ground beef, 100% beef (all lean levels)",
       "itemID" : "ground-beef-80",
       "kind" : "regular",
       "price" : "7.016",
-      "region" : "Northeast",
-      "source" : "bls"
-    },
-    {
-      "date" : "2026-08-01",
-      "detail" : "Ground beef, 100% beef (all lean levels)",
-      "itemID" : "ground-beef-80",
-      "kind" : "regular",
-      "price" : "6.989",
       "region" : "Northeast",
       "source" : "bls"
     },
@@ -972,26 +980,26 @@
       "storeCount" : 212
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "Branded Choice, Conventional, 50 stores, $13.99–$24.99",
-      "grade" : "choice",
-      "itemID" : "ribeye-boneless",
+      "date" : "2026-12-11",
+      "detail" : "Branded, no grade stated, ABF, Grass Fed, 360 stores, $16.99",
+      "grade" : "ungraded",
+      "itemID" : "ribeye-boneless-grassfed",
       "kind" : "sale",
-      "price" : "19.93",
+      "price" : "16.99",
       "region" : "Northeast",
       "source" : "usda",
-      "storeCount" : 50
+      "storeCount" : 360
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "No grade stated, Conventional, 26 stores, $10.99–$22.99",
+      "date" : "2026-12-11",
+      "detail" : "No grade stated, ABF, Grass Fed, 147 stores, $28.78",
       "grade" : "ungraded",
-      "itemID" : "ribeye-boneless",
+      "itemID" : "ribeye-boneless-grassfed",
       "kind" : "sale",
-      "price" : "21.61",
+      "price" : "28.78",
       "region" : "Northeast",
       "source" : "usda",
-      "storeCount" : 26
+      "storeCount" : 147
     },
     {
       "date" : "2026-12-04",
@@ -1093,15 +1101,26 @@
       "storeCount" : 379
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "No grade stated, ABF, Grass Fed, 73 stores, $35.98",
-      "grade" : "ungraded",
-      "itemID" : "ribeye-boneless-grassfed",
+      "date" : "2026-12-11",
+      "detail" : "Branded Choice, Conventional, 27 stores, $12.99",
+      "grade" : "choice",
+      "itemID" : "sirloin-boneless",
       "kind" : "sale",
-      "price" : "35.98",
+      "price" : "12.99",
       "region" : "Northeast",
       "source" : "usda",
-      "storeCount" : 73
+      "storeCount" : 27
+    },
+    {
+      "date" : "2026-12-11",
+      "detail" : "Choice, Conventional, 66 stores, $8.99–$9.99",
+      "grade" : "choice",
+      "itemID" : "sirloin-boneless",
+      "kind" : "sale",
+      "price" : "9.73",
+      "region" : "Northeast",
+      "source" : "usda",
+      "storeCount" : 66
     },
     {
       "date" : "2026-12-04",
@@ -1390,37 +1409,37 @@
       "storeCount" : 188
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "Select, Conventional, 37 stores, $9.99",
-      "grade" : "select",
-      "itemID" : "sirloin-boneless",
+      "date" : "2026-12-11",
+      "detail" : "Choice, Conventional, 196 stores, $12.99–$17.99",
+      "grade" : "choice",
+      "itemID" : "strip-boneless",
       "kind" : "sale",
-      "price" : "9.99",
+      "price" : "14.24",
       "region" : "Northeast",
       "source" : "usda",
-      "storeCount" : 37
+      "storeCount" : 196
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "Choice, Conventional, 44 stores, $8.99–$11.49",
-      "grade" : "choice",
-      "itemID" : "sirloin-boneless",
+      "date" : "2026-12-11",
+      "detail" : "No grade stated, Conventional, 192 stores, $7.99",
+      "grade" : "ungraded",
+      "itemID" : "strip-boneless",
       "kind" : "sale",
-      "price" : "10.41",
+      "price" : "7.99",
       "region" : "Northeast",
       "source" : "usda",
-      "storeCount" : 44
+      "storeCount" : 192
     },
     {
-      "date" : "2026-09-18",
-      "detail" : "Choice, Conventional, 41 stores, $5.99–$13.59",
+      "date" : "2026-12-11",
+      "detail" : "Branded Choice, Conventional, 163 stores, $10.99–$19.99",
       "grade" : "choice",
-      "itemID" : "sirloin-boneless",
+      "itemID" : "strip-boneless",
       "kind" : "sale",
-      "price" : "10.07",
+      "price" : "13.22",
       "region" : "Northeast",
       "source" : "usda",
-      "storeCount" : 41
+      "storeCount" : 163
     },
     {
       "date" : "2026-12-04",
@@ -1685,39 +1704,6 @@
       "region" : "Northeast",
       "source" : "usda",
       "storeCount" : 14
-    },
-    {
-      "date" : "2026-09-18",
-      "detail" : "No grade stated, Conventional, 61 stores, $10.99–$13.99",
-      "grade" : "ungraded",
-      "itemID" : "strip-boneless",
-      "kind" : "sale",
-      "price" : "12.91",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 61
-    },
-    {
-      "date" : "2026-09-18",
-      "detail" : "Choice, Conventional, 362 stores, $14.99–$17.99",
-      "grade" : "choice",
-      "itemID" : "strip-boneless",
-      "kind" : "sale",
-      "price" : "15.40",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 362
-    },
-    {
-      "date" : "2026-09-18",
-      "detail" : "Branded Choice, Conventional, 55 stores, $10.99–$12.99",
-      "grade" : "choice",
-      "itemID" : "strip-boneless",
-      "kind" : "sale",
-      "price" : "11.61",
-      "region" : "Northeast",
-      "source" : "usda",
-      "storeCount" : 55
     }
   ]
 }
