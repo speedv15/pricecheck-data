@@ -1,9 +1,11 @@
 # Price Check reference prices
 
-Weekly grocery reference prices for the Northeast US, published for the Price Check iOS app.
+Weekly grocery reference prices for the Northeast US, published for the MyMeat iOS app (CheckMyMeat on the App Store).
+The site also hosts the app's [support](https://checkmymeat.cdelaszlo.com/support/) and
+[privacy policy](https://checkmymeat.cdelaszlo.com/privacy/) pages.
 Generated automatically every Saturday; don't edit by hand.
 
-**File:** [`v1/baseline-prices.json`](https://speedv15.github.io/pricecheck-data/v1/baseline-prices.json)
+**File:** [`v1/baseline-prices.json`](https://checkmymeat.cdelaszlo.com/v1/baseline-prices.json)
 
 ## Sources
 - **USDA AMS** weekly grocery store feature activity reports (advertised sale prices, Northeast
